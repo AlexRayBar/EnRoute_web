@@ -1,16 +1,16 @@
 <!doctype html>
-<html data-theme="lemonade" lang="en">
+<html data-theme="lemonade" lang="fr">
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon_jeu-DydwRSoq.png" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon_jeu_bien-CHrdZlJX.avif" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>w3-final-src</title>
-  <script type="module" crossorigin src="./assets/main-CqM1c7hr.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-sXqWEX8-.css">
+  <title>Home</title>
+  <script type="module" crossorigin src="./assets/main-CwbCgi4V.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-BBrGUq4I.css">
 </head>
 
-<body>
+<body data-barba="wrapper">
   <div id="app"></div>
 
   <header>
@@ -18,19 +18,19 @@
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <a href="./index.html" class="inline-flex items-center px-2">
-          <img src="./assets/logo_enroute-B3Tolsf9.png" alt="En Route!" class="h-12 w-auto" />
+          <img src="./assets/logo_enroute-DDm-f7vt.webp" loading="lazy" alt="En Route!" class="h-12 w-auto" />
         </a>
       </div>
 
       <div class="navbar-center hidden lg:flex">
-        <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./jeu.html">Jeu</a></li>
-          <li><a href="./contact.html">Contact</a></li>
-        </ul>
+        <div role="tablist" class="tabs tabs-border">
+          <a role="tab" class="tab tab-active" href="./index.html">Acceuil</a>
+          <a role="tab" class="tab" href="./jeu.html">Jeu</a>
+          <a role="tab" class="tab" href="./contact.html">Contact</a>
+        </div>
       </div>
 
-      <div class="navbar-end">
+      <div class="navbar-end gap-4">
         <label class="swap swap-rotate">
           <input type="checkbox" />
 
@@ -48,16 +48,101 @@
               d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
           </svg>
         </label>
+        <label class="toggle text-base-content">
+          <input type="checkbox" value="forest" class="theme-controller" />
+
+          <svg aria-label="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </g>
+          </svg>
+
+          <svg aria-label="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </g>
+          </svg>
+
+        </label>
       </div>
     </div>
 
   </header>
-  <main></main>
-  <footer>
-    <p>Projet étudiant réalisé par Alexander Rayner-Barcelli.</p>
-    <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
-    <p>Non affilié aux titulaires des droits.</p>
-</footer>
+  <main data-barba="container">
+    <div class="hero bg-base-200 min-h-screen">
+      <div class="hero-content w-full max-w-none flex-col lg:flex-row-reverse lg:justify-between p-10">
+
+
+        <div class="ImageJeu"><div class=" aura aura-xl aura-gold">
+          <img alt="Jouez En Route" src="./assets/en-route-horizontal--TXQrdlt.avif" loading="lazy" class=" w-4xl rounded-xl" />
+        </div></div>
+
+
+        <div class="p-6 lg:pl-16">
+          <div class="GameTitle"><h1 class="text-7xl font-bold mb-6">En Route!</h1></div>
+          <div class="aura aura-gold w-fit">
+            <a href="https://alxxray.itch.io/en-route" class="btn btn-xl btn-primary">Jouez maintenant!</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <section class="bg-base-200 py-12 flex flex-col">
+
+      <div class="TitleLancement flex items-center justify-center">
+        <h1 class="text-5xl font-bold mr-200 ">Lancement du jeu</h1>
+      </div>
+      <div class="flex flex-col ml-250 my-50">
+        <h2 class="TextDateSortie text-4xl font-bold text-center">Date de sortie :</h2>
+        <p class="TextDateDec text-3xl text-center underline mt-5 text-primary">10 Décembre 2026</p>
+      </div>
+
+      <div>
+        <h2 class="TitlePlateformes text-5xl font-bold text-center items-center  justify-center">Plateformes</h2>
+
+        <div class="flex w-full items-center pl-40 pr-40 my-10 gap-4">
+          <div class="Card1 card bg-base-300 rounded-box h-70 grow place-items-center justify-center shadow-xl">
+            <h1 class="text-4xl">Windows</h1>
+            <img src="./assets/Logo_Windows_11-C8t53u0l.webp" alt="Windows Logo" class="h-36 w-auto" />
+
+          </div>
+          <div class="DivideOu divider divider-horizontal text-2xl text-primary">Ou</div>
+          <div class="Card2 card bg-base-300 rounded-box h-70 grow place-items-center justify-center shadow-xl">
+            <h1 class="text-4xl">Mac</h1>
+            <img src="./assets/Apple_logo-Bke0dP4K.webp" alt="Mac Logo" class="h-36 w-auto block dark:hidden" />
+            <img src="./assets/Apple_logo_dark-DP4wFGrK.webp" alt="Mac Logo" class="h-36 w-auto hidden dark:block" />
+          </div>
+        </div>
+
+
+
+
+
+      </div>
+      <div class="flex flex-col items-center justify-center mt-10">
+        <iframe frameborder="0" src="https://itch.io/embed-upload/21274069?color=000000" allowfullscreen="" width="960"
+          height="540"><a href="https://alxxray.itch.io/en-route">Play En Route! on itch.io</a></iframe>
+      </div>
+
+    </section>
+
+
+  </main>
+  <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+    <p>Projet étudiant réalisé par Alexander Rayner-Barcelli. <br> Techniques d'intégration multimédia, Collège
+      Montmorency. <br> Non affilié aux titulaires des droits.</p>
+
+  </footer>
+
 
 
 </body>

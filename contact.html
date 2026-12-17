@@ -1,34 +1,36 @@
 <!doctype html>
-<html data-theme="lemonade" lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./assets/favicon_jeu-DydwRSoq.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-src</title>
-    <script type="module" crossorigin src="./assets/main-CqM1c7hr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/main-sXqWEX8-.css">
-  </head>
-  <body>
-    <div id="app"></div>
-   
- <header>
+<html data-theme="lemonade" lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon_jeu_bien-CHrdZlJX.avif" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  <script type="module" crossorigin src="./assets/main-CwbCgi4V.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-BBrGUq4I.css">
+</head>
+
+<body>
+  <div id="app"></div>
+
+  <header>
 
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <a href="./index.html" class="inline-flex items-center px-2">
-          <img src="./assets/logo_enroute-B3Tolsf9.png" alt="En Route!" class="h-12 w-auto" />
+          <img src="./assets/logo_enroute-DDm-f7vt.webp" alt="En Route!" class="h-12 w-auto" />
         </a>
       </div>
 
       <div class="navbar-center hidden lg:flex">
-        <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./jeu.html">Jeu</a></li>
-          <li><a href="./contact.html">Contact</a></li>
-        </ul>
+        <div role="tablist" class="tabs tabs-border">
+          <a role="tab" class="tab" href="./index.html">Acceuil</a>
+          <a role="tab" class="tab" href="./jeu.html">Jeu</a>
+          <a role="tab" class="tab tab-active" href="./contact.html">Contact</a>
+        </div>
       </div>
 
-      <div class="navbar-end">
+      <div class="navbar-end gap-4">
         <label class="swap swap-rotate">
           <input type="checkbox" />
 
@@ -46,17 +48,51 @@
               d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
           </svg>
         </label>
+        <label class="toggle text-base-content">
+  <input type="checkbox" value="forest" class="theme-controller" />
+
+  <svg aria-label="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></g></svg>
+
+  <svg aria-label="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></g></svg>
+
+</label>
       </div>
     </div>
 
   </header>
-<main></main>
-<footer>
-    <p>Projet étudiant réalisé par Alexander Rayner-Barcelli.</p>
-    <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
-    <p>Non affilié aux titulaires des droits.</p>
-</footer>
+  <main>
+
+    
+<form id="formulaire-contact" class="flex flex-col gap-4 max-w-2xl w-full mx-auto my-12 bg-base-300 p-8 rounded-xl">
+
+  <label class="floating-label">
+    <span>Courriel</span>
+    <input type="email" name="courriel" placeholder="nom@exemple.com" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Sujet</span>
+    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Message</span>
+    <textarea name="message" placeholder="Message" class="textarea w-full min-h-40" required></textarea>
+  </label>
+
+  <button type="submit" class="btn btn-primary">Envoyer</button>
+
+  <div id="retour-envoi" role="alert"></div>
+</form>
+
+  </main>
+  <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+    <p>Projet étudiant réalisé par Alexander Rayner-Barcelli. <br> Techniques d'intégration multimédia, Collège
+      Montmorency. <br> Non affilié aux titulaires des droits.</p>
+
+  </footer>
 
 
-  </body>
+</body>
+
 </html>
